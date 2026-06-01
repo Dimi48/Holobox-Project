@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+
+# NuGet (depends on approach; usually don't commit /packages for PackageReference)
+packages/
+
+# Rider
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
